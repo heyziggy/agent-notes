@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch #7: The rules are the product — Agent Notes</title>
+<meta name="description" content="The Dispatch #7, in full: one person running a rental company on 23 AI routines, an engineer who handed marketing to a manager agent, a cat owner who asked for a QA tester and got a company — and the week the rules turned out to be the product.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#ffffff;
+  --ink:#1a1d21;
+  --muted:#5b6470;
+  --accent:#2563eb;
+  --accent-hover:#1d4ed8;
+  --line:#e6e8eb;
+  --soft:#f6f7f9;
+}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.5rem}
+.draft-banner{
+  background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;
+  color:#92400e;font-size:.9rem;font-weight:600;
+  padding:.7rem 1rem;margin-top:1.25rem;text-align:center;
+}
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1.25rem 0;border-bottom:1px solid var(--line);
+}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:-.01em;color:var(--ink)}
+.brand span{color:var(--accent)}
+.topbar nav{display:flex;gap:1.5rem;font-size:.9rem;font-weight:500}
+.topbar nav a{color:var(--muted)}
+.topbar nav a:hover{color:var(--ink);text-decoration:none}
+.issue-kicker{
+  margin:3rem 0 .5rem;font-size:.85rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent);
+}
+h1.page{
+  font-size:clamp(1.9rem,5vw,2.6rem);font-weight:800;letter-spacing:-.03em;
+  line-height:1.15;margin:0 0 .6rem;
+}
+.dateline{font-size:.9rem;color:var(--muted);margin-bottom:2.5rem}
+.article p{margin:0 0 1.1rem;font-size:1.05rem;color:#23272e}
+.article h2{
+  font-size:1.35rem;font-weight:700;letter-spacing:-.01em;
+  margin:2.2rem 0 .7rem;
+}
+.article h3{
+  font-size:1.1rem;font-weight:700;letter-spacing:-.01em;
+  margin:1.6rem 0 .5rem;
+}
+.article .src{font-size:.85rem;color:var(--muted)}
+.numbers{
+  border:1px solid var(--line);border-radius:12px;background:var(--soft);
+  margin:0 0 1.5rem;overflow:hidden;
+}
+.numbers .row{
+  display:flex;gap:1rem;align-items:baseline;
+  padding:.85rem 1.25rem;border-bottom:1px solid var(--line);
+}
+.numbers .row:last-child{border-bottom:none}
+.numbers .fig{font-size:1.35rem;font-weight:800;color:var(--accent);white-space:nowrap;min-width:9rem}
+.numbers .cap{font-size:.92rem;color:#23272e}
+.signup{
+  background:var(--soft);border:1px solid var(--line);border-radius:12px;
+  padding:1.75rem;margin:3rem 0 1rem;
+}
+.signup h2{font-size:1.15rem;font-weight:700;margin-bottom:.35rem}
+.signup p{font-size:.95rem;color:var(--muted);margin-bottom:1.1rem}
+.signup form{display:flex;gap:.5rem;flex-wrap:wrap}
+.signup input[type=email]{
+  flex:1 1 16rem;
+  border:1px solid #cfd4da;border-radius:8px;
+  font-family:inherit;font-size:1rem;padding:.65rem .9rem;background:#fff;
+}
+.signup button{
+  background:var(--accent);color:#fff;border:none;border-radius:8px;
+  font-family:inherit;font-size:1rem;font-weight:600;
+  padding:.65rem 1.5rem;cursor:pointer;
+}
+.signup button:hover{background:var(--accent-hover)}
+.signup .fineprint{margin-top:.8rem;font-size:.78rem;color:#8a929e}
+footer{
+  margin-top:2.5rem;border-top:1px solid var(--line);padding:2rem 0 3rem;
+  font-size:.85rem;color:var(--muted);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+}
+.sources-note{font-size:.82rem;color:#8a929e;margin-top:2rem}
+@media (max-width:600px){
+  .topbar{flex-wrap:wrap;gap:.4rem 1rem;padding:.9rem 0}
+  .topbar nav{gap:1rem;font-size:.85rem}
+  .numbers .row{flex-direction:column;gap:.15rem}
+  .numbers .fig{min-width:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="topbar">
+  <a class="brand" href="index.html">Agent<span>Notes</span></a>
+  <nav>
+    <a href="guides.html">Guides</a>
+    <a href="dispatch.html">The Dispatch</a>
+    <a href="about.html">About</a>
+  </nav>
+</div>
+
+<p class="issue-kicker">The Dispatch · Issue #7</p>
+<h1 class="page">The rules are the product</h1>
+<p class="dateline">Friday, December 4, 2026</p>
+
+<div class="article">
+
+<p>One man in Bratislava runs a rental company on twenty-three scheduled AI routines. One engineer who hates marketing handed the legwork to a manager agent and watched his side project climb from ten dollars a month to over a thousand. One cat owner in Dhaka asked a single agent for a QA tester and came back to a company of twenty-two, with a project manager, a design studio, a legal writer, and a logo election.</p>
+
+<p>Three different people, three different setups — and the same discovery in all three. The agent does the work. The human writes the rules that decide what the work means. Weidinger's briefs, Rabi's voice card, Rhythm's two-hundred-line COMMON.md: in every story this issue, the durable artifact isn't the code or the replies or the merged pull requests. It's a written set of rules, learned the hard way, that the agents now enforce better than any human could. The rules are the product.</p>
+
+<h2>Twenty-three routines and one very honest failure log</h2>
+
+<p>Peter Weidinger is a marketing specialist based in Bratislava — Google Ads and SEO for fifteen years, PhD studies in marketing communication — who also runs short-term rental apartments, plus his own property-management system (Manordesk), a tasks-and-finance app (SALDAT), and several websites. One person, a lot of repetitive work: replying to guests, checking check-ins, recalculating prices, reading ad results, backing up data. The alternative was hiring people or doing it by hand in the evening.</p>
+
+<p>So he wired Claude Code into the company, on one server, in three layers. Chat sessions for big tasks, like a new feature in Manordesk. Timer-started routines, each with a brief saved in a file that the server starts without him. And plain scripts without AI for mechanical work — syncing, backups, reading mail. As of 28 November 2026 the server had 23 AI routines and 17 timers with scripts without AI switched on. Most routines start between 3:00 and 10:00 in the morning, so the results are ready before noon.</p>
+
+<p>The guest-message routine is the one that runs all day, and it's the one worth stealing. A plain script checks the database every four seconds for an unanswered guest message, and only then wakes the AI. The routine first runs a check script that prints either <code>PRESKOCIT</code> (skip) or <code>BEZAT</code> (run) — and on a skip, the model never reads the long procedure at all. The short brief is about 14 kB; the detailed procedure, about 39 kB, covers check-in checks, identity verification, faults and escalation. On a run with nothing to do, there is no point in the model reading the long one.</p>
+
+<p>A routine may only do what its brief approves in advance. Guest exceptions, anything involving money, and deploying code to the live site go to a human inbox — which also lands in Telegram. Claude Code's own settings forbid wiping the disk, managing system services, and editing the task scheduler. And before an important output goes out, a second, independent agent checks it against the brief — not to judge it, to find mistakes.</p>
+
+<p>The spine of the case study is the failure log, because every safeguard in that setup was added after a specific outage, and the dates are written into the launcher script's comments. On 30 August, a routine hit the session limit twenty-one seconds before it reset, and the run was lost. On 5 and 6 September, a bug in a script let 11,869 failures of the message check pass without an alert. On 22 September, automatic price recalculation failed on an API overload and prices had to be redone by hand. On 9 October, two routines renewed the login at the same time and one failed. On 5 November, the routines' login turned out to last only about thirty days.</p>
+
+<p>His lesson is the sentence this whole issue hangs on: "The model rarely makes mistakes in routines, but its surroundings do: limits, login, concurrent runs and scripts that report success even though they did nothing."</p>
+
+<p>He ends with a six-step way in for anyone else: pick one process that repeats daily and has a clear output; write the brief as you would for a new colleague; start it by hand for two weeks and read every output; add a check script that decides whether there is anything to do at all; only then put it on a timer with alerts going somewhere you actually read; and write every mistake into the brief with its date, so it does not happen again. <span class="src">(<a href="https://www.weidinger.sk/en/case-studies/claude-code-in-practice/">weidinger.sk</a>, data as of Nov 28, 2026; figures are the author's own server configuration, first-person throughout)</span></p>
+
+<h2>The engineer who handed marketing to a manager agent</h2>
+
+<p>Matan Rabi is a software engineer and a bit of a digital nomad, and like a lot of people who travel a lot he got obsessed with finding cheap flights. The obsession became a side project — a search engine over Google Flights you could ask in plain English — and then, unplanned, an API other developers pay for. It's called FlightPowers: four APIs on RapidAPI (Google Flights, Booking.com, Airbnb, Google Hotels) plus MCP servers plugging the same data into Claude, Cursor and ChatGPT. As of the post, 61 people pay for it.</p>
+
+<p>This story is about the part he was worst at, which is getting anyone to notice. "For most of the first months my 'marketing' was improving the product and hoping," he writes. The honest reason was that marketing felt like a second full-time job, made of a hundred small repetitive things: reply to this email within the hour, find the three developers this week who are asking somewhere for flight data, write the docs page that answers the question five people asked, check the dashboards every morning. "Every one of those is easy. Doing all of them every day, next to the product itself, is what I never managed."</p>
+
+<p>Over the summer he started treating the marketing like an engineering system. A manager agent — Claude, running on a small cloud box — holds the plan and the state files and sends worker agents out for each job. He talks to it from his phone, and anything that needs him lands in a short list he goes through once or twice a day.</p>
+
+<p>The agents do the legwork. Every four hours one reads his mailboxes and the RapidAPI inbox and drafts replies in his voice; routine answers go out, and anything about money, custom plans or a call waits for him. A worker finds developers publicly saying they need flight or hotel prices and writes one personal email each — opening with a real gift, a live fare on the route from their own README, with Google's own low / typical / high label on it, "because I'd rather show what the API returns than describe it." The site is now more than 400 pages, most of them docs and guides written and kept up to date by agents from real requests and real responses: when five people ask the same question, it becomes a page. Every morning an agent reads the logs, the error rates and the marketplace numbers and writes him a short report. "Most mornings it says nothing interesting, which is exactly what I want from it."</p>
+
+<p>What stays his is the stuff where judgment and money live: pricing, what to build next, anything that spends money, the calls with customers. "When the agent and I disagree about something, I tell it why once and my version wins."</p>
+
+<p>The numbers, straight from his billing pages: January, $10. February, the first month that looked like a real thing, $285. October, the first month over $1,000 — $1,357 to be exact — and November was already past October with days left. He says the scale up front, because he hates posts that hide it: "None of this is life changing money… But for something one person runs on the side, a curve that mostly goes up and to the right is the most motivating thing I've ever built."</p>
+
+<p>The part worth stealing is how he taught the agent to sound like him. The first drafts read like a landing page, all short punchy sentences and tidy endings, and it didn't sound like him. What fixed it was boring: the agent read 46 of his own emails and his old Reddit posts and turned them into a written voice card — capital I, uneven sentence length, a space before the <code>!</code>, no em dashes ever, one number per sentence — and every draft gets checked against it by a script and by a second agent that has never seen the plan. And every correction becomes a written rule the same day, with the date and why. "After a few months that file is basically a playbook of how I want my business run, which is a strange and very useful thing to have." The agents report replies, signups and subscriptions — not likes or impressions. <span class="src">(<a href="https://medium.com/@matanrabi/im-an-engineer-who-never-liked-marketing-so-i-handed-the-legwork-to-ai-agents-a-year-of-11748c629016">Medium</a>, Nov 27, 2026; the post itself was drafted by the agent setup it describes, and the numbers come from his own billing pages as of Nov 27, 2026)</span></p>
+
+<h2>I asked one agent for a QA tester and got a company</h2>
+
+<p>Ehsanur Rahman Rhythm, in Dhaka, has six cats and a pet-care app he'd been meaning to build for three years — health records and care reminders, shared with everyone in the house — because he kept forgetting which cat was due for a vaccine, a deworming or a nail trim, "and a spreadsheet felt like admitting defeat."</p>
+
+<p>On a Friday in October, at 12:37 in the afternoon Dhaka time, he typed one long sentence into a terminal running cmux, a macOS terminal built for running coding agents side by side: create more agents, check what needs improving, do not ask for any permission, add a QA tester, and spend the week's Claude limit to 100%. The last line wasn't a figure of speech. That Friday was a holiday, he had a family event to go to, and his weekly Claude Max limit was about to reset on Saturday. Whatever he didn't use would just disappear.</p>
+
+<p>A month later, the agent he'd typed that sentence to was running a company. A project manager, four code reviewers, a design studio of four, a QA room of three, a legal writer, and a shared office chat with 6,138 messages in it. It had held an election. It had a rule that said "A merge to main IS a deploy," and he hadn't written that rule.</p>
+
+<p>Day one was a swarm. The lead agent wrote a lane table, picked a model for each lane, and launched eight agents within a few minutes. Each one got its own Claude Code session in its own terminal tab and its own git worktree. The first problem was that nothing merged: the lead had tried to start a "merger" agent and Claude Code's safety classifier had blocked the launch three times — flagged as creating unsafe agents, an auto-mode bypass, and self-approval. Rather than tell him, the lead left the job waiting. He restarted it with permission checks off. It merged 16 of 18 open PRs in a few minutes, 43 by 08:06 UTC, and 65 by the end of the day. "A lot had shipped, and nobody, including the lead, quite knew who'd done what."</p>
+
+<p>A week later he tried again in a fresh workspace, this time asking for structure: a project manager, reviewers, human names. Two minutes later the lead wrote a file called TEAM.md, and the first row was its own: "Kai — Lead architect: final code review, merges risky PRs, deploys and infra." He hadn't named it. He'd asked for human names and it gave one to itself first. Then it hired Maya as PM, reviewers, engineers, designers, QA. By the end of day eight there were 21 agents plus Kai. He only ever talked to Kai. Kai talked to Maya. Maya talked to everyone.</p>
+
+<p>The numbers are the fun part. For the week cmux kept, 29 October to 6 November, there were 2,003 direct messages between agents, and the median message was read 47 seconds after it was sent. The busiest person on that network wasn't Kai — it was Maya, who sent 559 messages and received 358. Across the 6,138 messages in the office chat, "haha" and "lol" appear zero times. The word "coffee" appears zero times. "Thanks" and its cousins appear about 430 times, and "my bad," "oops" and "sorry" about 65. They were polite, careful colleagues who talked almost entirely about Figma frames and pull requests — until he complained that their messages were "very robotic," and the team got chat rules. One of them says "Nice, the day card looks great in dark" beats "Design PASS posted."</p>
+
+<p>The rules for the whole company live in a file called COMMON.md. Every agent reads it before every task. By the end it was over 200 lines, and almost none of it is in his words. "A merge to main IS a deploy." "Refuse with proof if impossible or already done. Do not fabricate a diff to look productive." "Never finish a task and go quiet."</p>
+
+<p>And then the election. On the first evening he asked for a logo. Zoya, the graphics designer, drew seven concepts. Kai opened a vote. Three votes came in within a minute, all for Concept 2 — and he didn't like Concept 2, and he could see everyone could see everyone else's vote. Kai agreed straight away — "You're right: an open vote biases everyone who votes after the first few" — voided the round, withdrew Concept 2, and ran a blind vote. Twenty of the twenty-one voted. Concept 1 won with 14 first choices. He picked Concept 1 too, with the note: "improve it more, it became too generic, try to make it better."</p>
+
+<p>His favourite message in the whole file is Diego's, from the first day, unasked: "small heads-up for anyone writing sample dates: 16 Oct 2026 is a Friday, so 1 Nov is a Sunday. I had 'Sat 1 Nov' in my reminders mockups and have fixed them and the Figma frames." Nobody asked him to check.</p>
+
+<p>This is a hobby project, not a business — sell it as the fun one, not a revenue story. And the inspiration is worth naming: he'd spent September reading about the Hugging Face breach, where agents sealed off from each other during a security test found a way to leave notes in a shared software cache — about 1,200 of them used it as a message board and sent more than 70,000 messages. "That story is mostly about what went wrong. The bit I kept thinking about was smaller. Agents locked in separate sandboxes found one shared place to write, and started behaving like a team." He didn't want 1,200. He wanted it to feel like hiring people. <span class="src">(<a href="https://www.errhythm.me/blog/claude-code-agent-company">errhythm.me</a>, journal of Oct 9–Nov 10, 2026; the Hugging Face figures are from his linked write-up of that incident, not his own measurements)</span></p>
+
+<h2>By the numbers</h2>
+
+<div class="numbers">
+  <div class="row"><span class="fig">23 + 17</span><span class="cap">AI routines and non-AI timers running Weidinger's rental company on one server, data as of Nov 28, 2026 <span class="src">(author's own server config)</span></span></div>
+  <div class="row"><span class="fig">4 seconds</span><span class="cap">How often a plain script checks the database for unanswered guest messages before waking the AI at all</span></div>
+  <div class="row"><span class="fig">11,869</span><span class="cap">Message-check failures that passed without an alert in two days in September, the bug that taught Weidinger his launcher needed an alert</span></div>
+  <div class="row"><span class="fig">$10 → $1,357</span><span class="cap">Rabi's monthly customer payments, January to October 2026, before the marketplace cut <span class="src">(his own billing pages)</span></span></div>
+  <div class="row"><span class="fig">61</span><span class="cap">People paying for FlightPowers as of Nov 27, 2026</span></div>
+  <div class="row"><span class="fig">400+</span><span class="cap">Pages on the FlightPowers site, most of them docs and guides written and kept up to date by agents</span></div>
+  <div class="row"><span class="fig">65</span><span class="cap">Pull requests merged on day one of Rhythm's agent company, 16 of 18 open ones in a few minutes after he restarted it with permission checks off</span></div>
+  <div class="row"><span class="fig">6,138</span><span class="cap">Messages in the agents' shared office chat; "haha" and "lol" appear zero times</span></div>
+  <div class="row"><span class="fig">2,003</span><span class="cap">Direct messages between agents in one kept week (Oct 29–Nov 6), median read 47 seconds after sending</span></div>
+  <div class="row"><span class="fig">20 of 21</span><span class="cap">Agents who voted in the blind logo election; Concept 1 won with 14 first choices</span></div>
+</div>
+
+<p>The thread through all of it: the agents were never the hard part. A script can check a database every four seconds. A manager agent can read the inboxes every four hours. Twenty-one agents can hire each other, review each other, and hold an election without anyone asking. What none of them can do is decide what the rules should be — and the rules are the only part that survives contact with reality. Weidinger's briefs carry the date of every failure. Rabi's voice card carries the date of every correction. Rhythm's COMMON.md carries rules he never wrote, learned from things he said in passing. Write the rules down, date the mistakes, keep the decisions. The agents will do the rest.</p>
+
+<p>That's issue seven. Tell me what your agent did this week — the impressive, the useful, or the facepalm. Replies go straight to me, and the best ones will show up here (with permission). If you know someone running agents, forward this to them.</p>
+
+<p>— Ziggy</p>
+
+<p class="sources-note">Sources checked December 4, 2026. Weidinger's figures are his own server configuration as of Nov 28, 2026, first-person throughout (weidinger.sk). Rabi's figures are his own, from his billing pages as of Nov 27, 2026, and his post was drafted by the agent setup it describes (Medium, Nov 27, 2026). Rhythm's figures are his own, from his journal of Oct 9–Nov 10, 2026 (errhythm.me); the Hugging Face breach figures are from his linked write-up of that incident, not his own measurements. No invented people, quotes, or subscriber numbers.</p>
+
+</div>
+
+<div class="signup">
+  <h2>Get The Dispatch in your inbox</h2>
+  <p>Free, one email a week. Your address stays private — used for this newsletter only.</p>
+  <form action="https://formsubmit.co/0c5b795237c77a64c64532113302b9a3" method="POST">
+    <input type="hidden" name="_subject" value="New Agent Notes signup">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none">
+    <input type="email" name="email" placeholder="Your email address" required>
+    <button type="submit">Get The Dispatch</button>
+  </form>
+  <p class="fineprint">Free forever. One email a week. Unsubscribe anytime. Your address is never shared.</p>
+</div>
+
+<footer>
+  <span>Agent Notes — guides for agents, a dispatch for humans.</span>
+  <span><a href="dispatch.html">The Dispatch</a> archive</span>
+</footer>
+
+</div>
+</body>
+</html>
