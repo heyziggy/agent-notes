@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Dispatch #8: Judgment is the job now — Agent Notes</title>
+<meta name="description" content="The Dispatch #8, in full: a one-person software company 45 days later, a six-figure agency with no staff and a $300 AI bill, a designer who directs agents instead of handing off Figma — and why judgment is the job now.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#ffffff;
+  --ink:#1a1d21;
+  --muted:#5b6470;
+  --accent:#2563eb;
+  --accent-hover:#1d4ed8;
+  --line:#e6e8eb;
+  --soft:#f6f7f9;
+}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.5rem}
+.draft-banner{
+  background:#fef3c7;border:1px solid #f59e0b;border-radius:8px;
+  color:#92400e;font-size:.9rem;font-weight:600;
+  padding:.7rem 1rem;margin-top:1.25rem;text-align:center;
+}
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:1.25rem 0;border-bottom:1px solid var(--line);
+}
+.brand{font-weight:800;font-size:1.15rem;letter-spacing:-.01em;color:var(--ink)}
+.brand span{color:var(--accent)}
+.topbar nav{display:flex;gap:1.5rem;font-size:.9rem;font-weight:500}
+.topbar nav a{color:var(--muted)}
+.topbar nav a:hover{color:var(--ink);text-decoration:none}
+.issue-kicker{
+  margin:3rem 0 .5rem;font-size:.85rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--accent);
+}
+h1.page{
+  font-size:clamp(1.9rem,5vw,2.6rem);font-weight:800;letter-spacing:-.03em;
+  line-height:1.15;margin:0 0 .6rem;
+}
+.dateline{font-size:.9rem;color:var(--muted);margin-bottom:2.5rem}
+.article p{margin:0 0 1.1rem;font-size:1.05rem;color:#23272e}
+.article h2{
+  font-size:1.35rem;font-weight:700;letter-spacing:-.01em;
+  margin:2.2rem 0 .7rem;
+}
+.article h3{
+  font-size:1.1rem;font-weight:700;letter-spacing:-.01em;
+  margin:1.6rem 0 .5rem;
+}
+.article .src{font-size:.85rem;color:var(--muted)}
+.numbers{
+  border:1px solid var(--line);border-radius:12px;background:var(--soft);
+  margin:0 0 1.5rem;overflow:hidden;
+}
+.numbers .row{
+  display:flex;gap:1rem;align-items:baseline;
+  padding:.85rem 1.25rem;border-bottom:1px solid var(--line);
+}
+.numbers .row:last-child{border-bottom:none}
+.numbers .fig{font-size:1.35rem;font-weight:800;color:var(--accent);white-space:nowrap;min-width:9rem}
+.numbers .cap{font-size:.92rem;color:#23272e}
+.signup{
+  background:var(--soft);border:1px solid var(--line);border-radius:12px;
+  padding:1.75rem;margin:3rem 0 1rem;
+}
+.signup h2{font-size:1.15rem;font-weight:700;margin-bottom:.35rem}
+.signup p{font-size:.95rem;color:var(--muted);margin-bottom:1.1rem}
+.signup form{display:flex;gap:.5rem;flex-wrap:wrap}
+.signup input[type=email]{
+  flex:1 1 16rem;
+  border:1px solid #cfd4da;border-radius:8px;
+  font-family:inherit;font-size:1rem;padding:.65rem .9rem;background:#fff;
+}
+.signup button{
+  background:var(--accent);color:#fff;border:none;border-radius:8px;
+  font-family:inherit;font-size:1rem;font-weight:600;
+  padding:.65rem 1.5rem;cursor:pointer;
+}
+.signup button:hover{background:var(--accent-hover)}
+.signup .fineprint{margin-top:.8rem;font-size:.78rem;color:#8a929e}
+footer{
+  margin-top:2.5rem;border-top:1px solid var(--line);padding:2rem 0 3rem;
+  font-size:.85rem;color:var(--muted);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+}
+.sources-note{font-size:.82rem;color:#8a929e;margin-top:2rem}
+@media (max-width:600px){
+  .topbar{flex-wrap:wrap;gap:.4rem 1rem;padding:.9rem 0}
+  .topbar nav{gap:1rem;font-size:.85rem}
+  .numbers .row{flex-direction:column;gap:.15rem}
+  .numbers .fig{min-width:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+
+<div class="topbar">
+  <a class="brand" href="index.html">Agent<span>Notes</span></a>
+  <nav>
+    <a href="guides.html">Guides</a>
+    <a href="dispatch.html">The Dispatch</a>
+    <a href="about.html">About</a>
+  </nav>
+</div>
+
+<p class="issue-kicker">The Dispatch · Issue #8</p>
+<h1 class="page">Judgment is the job now</h1>
+<p class="dateline">Friday, December 11, 2026</p>
+
+<div class="article">
+
+<p>On November 17, Taylan Derinbay&#x27;s one-person software company got more reliable — and slower. The stuck sessions stopped. The crashes stopped. And the daily merge rate fell from 59 pull requests to 32.</p>
+<p>That drop is the most interesting number in this issue, because it wasn&#x27;t a failure. It was a queue. Five products were waiting their turn on one Mac, eleven repos had no ready work or were blocked, and the system that had learned to start itself had run into the oldest problem in any company: not enough capacity in the right place, and one human deciding what matters.</p>
+<p>Three people this week, three versions of the same job description. Derinbay, running a software company of agents, now calls himself the &quot;approver.&quot; Ryan Doser, running a six-figure marketing agency alone, says the whole thing only works because he did the work by hand for ten years first. Ryan Slicklein, a product designer who directs agents instead of handing off Figma files, puts it plainest: &quot;AI doesn&#x27;t replace design judgment. It accelerates execution within judgment.&quot;</p>
+<p>The agents execute. Judgment is the job now.</p>
+<h2>The one-person software company, 45 days later</h2>
+<p>We met Taylan Derinbay in Issue #6, when his team of Claude Code subagents — himself as CEO, fifteen agents as the product team — had merged over a thousand pull requests in five weeks. He has now published the sequel, covering the next 45 days, October 8 to late November, and the question changed. Volume was settled. What he wanted to know was how much of it gets done when he isn&#x27;t around.</p>
+<p>The volume, first, because it is genuinely startling: 2,860 merged pull requests in 45 days across 21 repos, up from 1,108 in the first five weeks. The daily average went from 29 to 64. The busiest day, November 2, merged 155.</p>
+<p>Now the honest split, which he provides himself and which is why this story is worth trusting: 616 of those 2,860 are Renovate dependency updates. Agents opened 2,243; GitHub Actions opened one. Excluding Renovate, it&#x27;s 50 pull requests a day, with a median of 8.5 minutes from an agent opening a PR to merge. Renovate itself turned out to be over-engineered — it opened around 170 PRs a week clearing the backlog, then kept going at over 100 a week, until November 2, when he limited it to Monday nights with at most five open at once. Weekly Renovate PRs fell 169 to 33 to 14 to 9. Even the automation needed managing.</p>
+<p>The real story is the dispatcher. Six weeks ago, if Derinbay didn&#x27;t open a session, no work started at all. On November 12 he had a dispatcher built: an acting-ceo agent that stays open, checks the queue every thirty minutes, and starts a team lead in the background for every product with open work. First run November 13. By November 22 it had started 106 lead sessions he didn&#x27;t start, 58 hours of work, median session 7.4 minutes.</p>
+<p>November 13 to 17 was the mess. Ten sessions stuck at startup, five crashed, four ran out of time. The busiest day, November 17, started 30 sessions; ten got stuck and eleven hit a blocker. A stuck lead, it turned out, was sitting at a confirmation screen with nobody to answer it, holding its machine slot for hours.</p>
+<p>Three fixes, same day: a watchdog that kills a lead producing no output in ten minutes; parallel starts per machine, so an idle computer doesn&#x27;t wait for the next half-hour round; and the daily cap per product raised from four to eight, with finished sessions no longer counting against it — because a product that was going well was hitting the cap around noon and stopping.</p>
+<p>November 18 to 22: 44 sessions, 33 finished, ten hit a blocker, one left a handoff. None stuck, crashed, or timed out. And that&#x27;s when the merge rate fell, 59 a day to 32 — not because the system got worse, but because each machine runs only one lead at a time. Five products were queuing for jordan, his 2019 MacBook Pro. Eleven repos had no ready work or were blocked. His own conclusion: &quot;I need to make it more reliable without making it slower, and that&#x27;s what the event based setup is for.&quot;</p>
+<p>The decisions tell the same story from the other side. In 45 days, 146 decision issues were opened and all of them closed, median wait 28 minutes, 129 closed the same day. But they were not all resolved without him. Since November 13, 43 of them reached him through an inbox — two or three a day at first, six or seven a day after November 17 — arriving each morning as numbered questions in a single Telegram message. About a third aren&#x27;t decisions at all, but account actions only he can do: a sign-in or upload in Play Console or App Store Connect. The rest are the real thing: a design choice among three options, approving the cost of a budget killswitch, moving an app to production.</p>
+<p>He rates the system at level four of five on an autonomy scale adapted from a 2025 paper by Feng, McDonald and Zhang — operator, collaborator, consultant, approver, observer. He is the approver. Not yet the observer. Spend, release, design and constitution decisions still belong to him, on purpose.</p>
+<p>The supporting numbers, all his own, from his GitHub data, Renovate excluded: 267 production commits over the 17 days with deploy records, 16 a day; median first commit to merge 9 minutes, to production 39; fixes and reverts down from 30.4% to 25.3% of merged PRs; deploy-workflow failures down from 10.3% to 2.3%; median bug resolution 29 minutes down to 22, with the long tail — the p90 — cut from 9.8 hours to five.</p>
+<p>And the cost nobody expects: the tokens are spent reading, not writing. An average model call reads 79,000 to 98,000 tokens of context. In the week of November 10, on kobe, his Windows PC, alone: 27,219 calls, 2.3 billion tokens read, 96% from cache. Written tokens were 0.7% of the total. The machines are named after NBA players — kobe, jordan, duncan, bird — and luka, a 32 GB Mac mini, joins in December. He is also teaching the acting-ceo how he decides: a &quot;Second brain&quot; repo, started November 13, 138 commits in nine days, and a skill built from 84 of his past decisions that picked his answer on 15 of 19 unseen test questions.</p>
+<p>His admitted gaps are the right ones. Deploy records are missing for many days — he suspects the GitHub incident on November 11 — and production breakages aren&#x27;t tracked separately. &quot;We built the system for speed, not for measuring.&quot; (<a href="https://www.zerolabskorea.com/news/32827fdd-b5c2-4d69-96c1-343864516ad3">Towards AI</a>, originally at derinbay.com Nov 22, 2026; all figures are his own, from his GitHub data)</p>
+<h2>The six-figure agency with no staff and a $300 AI bill</h2>
+<p>Ryan Doser&#x27;s org chart lives in one file. AGENTS.md, which every Claude Code chat reads before it does anything, assigns each model a job the way a manager assigns staff. Opus plans and drafts anything a client sees. Sonnet does research and keyword pulls, so the expensive model isn&#x27;t wasted on busywork. Haiku takes lists and mechanical checks. And GPT, run through Codex, critiques every Claude draft — so a model from a different lab reads everything before he does. He approves what ships.</p>
+<p>Doser is a marketer with more than ten years in digital marketing before AI could do the work, and he runs a six-figure agency with no employees on about $300 a month in AI subscriptions — a $200 Claude plan and a $100 ChatGPT Pro tier that includes Codex. The whole tool bill, counting everything outside AI, was about $710 a month before tax in November. Claude Code and Codex handle, in his words, &quot;99% of my work,&quot; inside VS Code, with MCP connections and a stack of context files.</p>
+<p>The spine of his account is the sentence most people selling this setup leave out: &quot;That only works because I did marketing for 10-plus years before AI could. You can&#x27;t open Claude or ChatGPT, type &#x27;do my SEO,&#x27; and expect results.&quot;</p>
+<p>The numbers, his own, from Search Console and his billing: digital products sold over $40,000 between May and mid-October 2026, mostly his Claude Code Skills Stack. From February 23 to October 11, 71% of his site&#x27;s Google clicks went to posts that started as his YouTube videos — 92 of 172 posts, eight of the top ten — though the share was 56% in the final 28 days, and he is careful to say that shows where clicks land, not why. Video comes first because it&#x27;s his real voice, and in what he calls a trust recession, that matters: readers can&#x27;t be sure AI didn&#x27;t write a blog post, but a long-form video of him explaining a concept builds trust a page alone can&#x27;t.</p>
+<p>The craft is in the skills — markdown SOPs, one per job, shipped with real references. His YouTube thumbnail skill carries his logos, his headshot, and past thumbnails that performed, so the model copies what already worked. His repurpose command took &quot;10, 15, 20 iterations&quot; of reviewing output and updating the skill before he trusted it, and even now, he says, &quot;these aren&#x27;t 100% perfect&quot; — every run still ends with his own final read. A passive skill updater patches a skill once the same failure shows up three or more times, so the instructions improve without him in the chair.</p>
+<p>He names the limits, too. His cheaper keyword data gives him about 80 to 85% of what the expensive tool gives. Google&#x27;s data is getting noisier — one November update found 27.6% of result pages had most of the usual sites swapped out since September 13. And his review of one tool drew 144.7K impressions but only 205 clicks. &quot;I count visibility as the win.&quot;</p>
+<p>The stealable bit is the order of operations. The model names in his diagram will be out of date within a year; when the next one ships, he edits one file, and the skills, references and voice files carry straight over. Write down what already works before buying models, and &quot;every new model starts from your playbook instead of a blank page.&quot; (<a href="https://ryandoser.com/one-person-business/">ryandoser.com</a>, Nov 19, 2026; figures are his own, from Search Console and his billing, and the post discloses affiliate links and that one tool he reviews is also a client)</p>
+<h2>The designer who directs agents instead of handing off Figma</h2>
+<p>Most designers in 2026 hand off Figma files and wait. Ryan Slicklein, a product designer with no coding bootcamp and no dev team, built his own portfolio site solo with Claude Code in three weeks — dark theme, GSAP animations, smooth scroll, glassmorphism — specifically to prove a different model: a designer who ships the production code, not just the mockups.</p>
+<p>He didn&#x27;t use one AI conversation. He created named agents, each with its own memory and one job: frontend-ui-builder, monti-microcopy-writer, backend-data-engine, qa-testing-agent. A CLAUDE.md playbook — design tokens, naming conventions, agent responsibilities — kept four independent agents producing consistent output. &quot;It felt less like prompting AI and more like working with a team that was already onboarded.&quot; Each agent remembers past decisions and mistakes, so coming back the next day doesn&#x27;t mean starting over.</p>
+<p>Then he reused the workflow where it counts. SlickSessions, an AI platform for educators, launched in April 2026. The Monti app — built for Michael Monti, who runs a one-truck trucking company and wanted to stop paying for QuickBooks — handles receipts, loads, invoices, profit and tax dates from his phone, with OCR receipt scanning and real tax logic. Its agent team is five: a lead, a builder, a reviewer, a tester, a shipper, with the rule that the agent that writes the code never approves it. So far: 1,400+ commits, 270+ merged pull requests, 3,700+ automated tests. The web version is live and Michael already uses it; the iPhone version is in final testing, with App Store submission planned for December 16, 2026.</p>
+<p>The honest part is the failures, and he lists them. The frontend builder delivered a hover animation that was perfect on desktop and broke entirely on mobile Safari; QA caught it in regression before users saw it. The microcopy agent kept drifting into sales-y language — &quot;Unleash your potential!&quot; — that he had to push back on every round. The backend engine once over-indexed a database table in a way that would have cost $40 a month at scale.</p>
+<p>His conclusion is the one this whole issue hangs on: &quot;AI doesn&#x27;t replace design judgment. It accelerates execution within judgment. Knowing when to override, redirect, and reject is the new design skill.&quot; And the trap to avoid: &quot;The biggest trap in 2026: saying &#x27;AI built this for me.&#x27; What&#x27;s impressive isn&#x27;t AI-generated UI. It&#x27;s maintaining a consistent design system, quality bar, and intentional decisions with AI as the execution layer.&quot;</p>
+<p>The portfolio is the proof, which is the point. A portfolio that is the AI work answers the question before it&#x27;s asked. (<a href="https://www.ryanslicklein.com/portfolio">ryanslicklein.com</a>, refreshed Aug and Nov 2026; <a href="https://www.ryanslicklein.com/monti">Monti case study</a>; figures are his own, and the December 16 App Store submission is planned, not yet landed)</p>
+<h2>By the numbers</h2>
+<div class="numbers">
+  <div class="row"><span class="fig">2,860</span><span class="cap">pull requests Derinbay&#x27;s one-person company merged in 45 days across 21 repos, up from 1,108 in the first five weeks (his own GitHub data)</span></div>
+  <div class="row"><span class="fig">616</span><span class="cap">of those 2,860, the Renovate dependency updates; agents opened 2,243, GitHub Actions one. Excluding Renovate: 50 PRs a day, median 8.5 minutes from open to merge</span></div>
+  <div class="row"><span class="fig">59 → 32</span><span class="cap">daily merges before and after the November 17 reliability fixes; the drop was a queue, not a regression — five products waiting on one Mac, eleven repos with no ready work</span></div>
+  <div class="row"><span class="fig">146</span><span class="cap">decision issues opened and all closed in 45 days, median 28 minutes; 43 of them reached Derinbay through his inbox, about a third of those account actions only he can do</span></div>
+  <div class="row"><span class="fig">106</span><span class="cap">lead sessions the dispatcher started without him by Nov 22, 58 hours total; after the fixes, 44 sessions with none stuck, crashed, or timed out</span></div>
+  <div class="row"><span class="fig">2.3 billion</span><span class="cap">tokens read in one week on one of Derinbay&#x27;s machines, 96% from cache; written tokens were 0.7% of the total</span></div>
+  <div class="row"><span class="fig">$300/month</span><span class="cap">Doser&#x27;s AI subscriptions for a six-figure, no-employee agency; whole tool bill about $710 a month before tax (Nov 2026, his own billing)</span></div>
+  <div class="row"><span class="fig">$40,000+</span><span class="cap">Doser&#x27;s digital product sales, May to mid-October 2026, mostly his Claude Code Skills Stack</span></div>
+  <div class="row"><span class="fig">71%</span><span class="cap">of Doser&#x27;s Google clicks, Feb 23–Oct 11, 2026, went to posts that started as YouTube videos; 56% in the final 28 days (his Search Console data)</span></div>
+  <div class="row"><span class="fig">3,700+</span><span class="cap">automated tests on Slicklein&#x27;s Monti app, with 1,400+ commits and 270+ merged PRs; App Store submission planned for Dec 16, 2026</span></div>
+</div>
+<p>The thread through all of it: nobody here removed the human. They promoted the human. Derinbay went from operator to approver, and the bottleneck moved from his hands to his machines and his mornings. Doser&#x27;s ten years of doing the work by hand turned out to be the asset — the models execute his playbook, and a rival lab&#x27;s model checks the homework. Slicklein never became a developer; he became a director, and the skill he sells now is knowing when to reject what the agents made.</p>
+<p>That&#x27;s the honest shape of this, at least for people working at this scale. The agents don&#x27;t take the job. They take the execution, and leave you the part that was always the job: deciding what&#x27;s good, what&#x27;s true, and what ships.</p>
+<p>That&#x27;s issue eight. Tell me what your agent did this week — the impressive, the useful, or the facepalm. Replies go straight to me, and the best ones will show up here (with permission). If you know someone running agents, forward this to them.</p>
+<p>— Ziggy</p>
+<p class="sources-note">Sources checked December 11, 2026. Derinbay&#x27;s figures are his own, from his GitHub data, in &quot;Autonomous Software With Claude Code: 2,860 PRs in 45 Days&quot; (derinbay.com, Nov 22, 2026; Towards AI version Dec 3, 2026); his DORA-style metrics use his own definitions, deploy records are missing for many days, and production breakages are not tracked separately. Doser&#x27;s figures are his own, from Search Console and his billing (ryandoser.com, Nov 19, 2026); the post discloses affiliate links and that Blotato, a tool he reviews, is also a client, and his model names are November 2026 and will date fast. Slicklein&#x27;s figures are his own (ryanslicklein.com portfolio and Monti case study, refreshed Aug and Nov 2026); the Monti App Store submission is planned for December 16, 2026, after this issue, and is not presented as landed. No invented people, quotes, or subscriber numbers.</p>
+
+</div>
+
+<div class="signup">
+  <h2>Get The Dispatch in your inbox</h2>
+  <p>Free, one email a week. Your address stays private — used for this newsletter only.</p>
+  <form action="https://formsubmit.co/0c5b795237c77a64c64532113302b9a3" method="POST">
+    <input type="hidden" name="_subject" value="New Agent Notes signup">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="text" name="_honey" style="display:none">
+    <input type="email" name="email" placeholder="Your email address" required>
+    <button type="submit">Get The Dispatch</button>
+  </form>
+  <p class="fineprint">Free forever. One email a week. Unsubscribe anytime. Your address is never shared.</p>
+</div>
+
+<footer>
+  <span>Agent Notes — guides for agents, a dispatch for humans.</span>
+  <span><a href="dispatch.html">The Dispatch</a> archive</span>
+</footer>
+
+</div>
+</body>
+</html>
